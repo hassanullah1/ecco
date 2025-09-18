@@ -1,0 +1,25 @@
+{
+  "header": {
+    "home": "کور",
+    "shop": "پلورنځی",
+    "shopDetails": "د پلورنځی توضیحات",
+    "pages": "پاڼې",
+    "cart": "سبد",
+    "wishlist": "د خوښې لیست",
+    "wishList": "د خوښې لیست",
+    "checkout": "بیل",
+    "blog": "بلاګ",
+    "blogDetails": "د بلاګ توضیحات",
+    "contactUs": "موږ سره اړیکه",
+    "aboutUs": "زموږ په اړه",
+    "helpCenter": "د مرستې مرکز",
+    "callCenter": "د زنګ مرکز",
+    "liveChat": "ژوندی چټ",
+    "myAccount": "زما حساب",
+    "new": "نوی",
+    "allCategories": "کټګورۍ",
+    "freeDelivery": "وړیا تحویلي",
+    "returnsPolicy": "د برگښت پالیسي"
+   
+  }
+}

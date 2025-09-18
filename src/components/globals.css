@@ -1,0 +1,78 @@
+/* styles/globals.css */
+:root {
+  --bg-color: #ffffff;
+  --text-color: #212529;
+  --border-color: #dee2e6;
+  --sidebar-bg: #f8f9fa;
+  --card-bg: #ffffff;
+  --table-bg: #ffffff;
+  --table-border: #dee2e6;
+  --primary-color: #178552;
+  --secondary-color: #6c757d;
+  --success-color: #198754;
+  --danger-color: #dc3545;
+  --warning-color: #ffc107;
+  --info-color: #0dcaf0;
+}
+
+.dark-mode {
+  --bg-color: #121212;
+  --text-color: #e9ecef;
+  --border-color: #41464b;
+  --sidebar-bg: #2d3035;
+  --card-bg: #1e1e1e;
+  --table-bg: #1e1e1e;
+  --table-border: #41464b;
+  --primary-color: #178552;
+  --secondary-color: #adb5bd;
+  --success-color: #51cf66;
+  --danger-color: #ff6b6b;
+  --warning-color: #ffd43b;
+  --info-color: #22b8cf;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.card {
+  background-color: var(--card-bg);
+  border-color: var(--border-color);
+}
+
+.table {
+  color: var(--text-color);
+  background-color: var(--table-bg);
+  border-color: var(--border-color);
+}
+
+.table-hover tbody tr:hover {
+  background-color: rgba(255, 255, 255, 0.075);
+}
+
+.btn-primary {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.btn-outline-primary {
+  color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.text-primary {
+  color: var(--primary-color) !important;
+}
+
+.bg-primary {
+  background-color: var(--primary-color) !important;
+}
+
+/* Add more component-specific styles as needed */

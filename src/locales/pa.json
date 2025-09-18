@@ -1,0 +1,24 @@
+{
+  "header": {
+    "home": "خانه",
+    "shop": "فروشگاه",
+    "shopDetails": "جزئیات فروشگاه",
+    "pages": "صفحات",
+    "cart": "سبد",
+    "wishlist": "لیست علاقه‌مندی",
+    "wishList": "لیست علاقه‌مندی",
+    "checkout": "تسویه",
+    "blog": "بلاگ",
+    "blogDetails": "جزئیات بلاگ",
+    "contactUs": "تماس با ما",
+    "aboutUs": "درباره ما",
+    "helpCenter": "مرکز کمک",
+    "callCenter": "مرکز تماس",
+    "liveChat": "چت زنده",
+    "myAccount": "حساب من",
+    "new": "جدید",
+    "allCategories": "دسته‌بندی‌ها",
+    "freeDelivery": "تحویل رایگان",
+    "returnsPolicy": "سیاست بازگشت"
+  }
+}

@@ -1,0 +1,27 @@
+{
+
+    "header": {
+      "home": "Home",
+      "shop": "Shop",
+      "shopDetails": "Shop Details",
+      "pages": "Pages",
+      "cart": "Cart",
+      "wishlist": "Wishlist",
+      "wishList": "Wishlist",
+      "checkout": "Checkout",
+      "blog": "Blog",
+      "blogDetails": "Blog Details",
+      "contactUs": "Contact Us",
+      "aboutUs": "About Us",
+      "helpCenter": "Help Center",
+      "callCenter": "Call Center",
+      "liveChat": "Live Chat",
+      "myAccount": "My Account",
+      "new": "New",
+      "allCategories": "Categories",
+      "freeDelivery": "Free Delivery",
+      "returnsPolicy": "Returns Policy"
+     
+    }
+
+}
